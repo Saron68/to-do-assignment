@@ -10,7 +10,6 @@ void main() {
   );
 }
 
-// A simple model describing one task.
 class Task {
   Task({
     required this.id,
@@ -25,7 +24,6 @@ class Task {
   bool isDone;
 }
 
-// Holds the app's data and notifies screens when something changes.
 class TaskProvider extends ChangeNotifier {
   final List<Task> _tasks = [];
   int _nextId = 1;
@@ -133,7 +131,6 @@ class TaskFlowApp extends StatelessWidget {
   }
 }
 
-// SCREEN 1: Dashboard
 class DashboardScreen extends StatelessWidget {
   const DashboardScreen({super.key});
 
@@ -378,8 +375,6 @@ class TaskCard extends StatelessWidget {
     );
   }
 }
-
-// SCREEN 2: The same form screen is used for both adding and editing.
 class TaskFormScreen extends StatefulWidget {
   const TaskFormScreen({super.key, this.task});
 
